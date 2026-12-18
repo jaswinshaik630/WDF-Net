@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.env
+venv/
+.venv/
+node_modules/
+dist/
+uploads/
+reports/*.pdf
+reports/*.xlsx
+ml_models/*.joblib
+backend/uploads/
+backend/ml_models/
+backend/reports/
+*.pyc
